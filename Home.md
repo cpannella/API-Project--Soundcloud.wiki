@@ -7,7 +7,7 @@ Welcome to the API-Project--Soundcloud wiki!
 
 
 ## Database Schema
-![SoundCloud Schema](https://user-images.githubusercontent.com/103207922/190828940-89e20643-c459-4986-af53-05c8cf2054bc.PNG)
+<img width="603" alt="soundcloud_dbdiagram" src="https://user-images.githubusercontent.com/103207922/190829182-ef669ca1-f193-4dc1-974e-4b5ae0522051.png">
 
 
 ## Feature List
