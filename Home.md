@@ -7,8 +7,8 @@ Welcome to the API-Project--Soundcloud wiki!
 
 
 ## Database Schema
+![SoundCloud Schema](https://user-images.githubusercontent.com/103207922/190828940-89e20643-c459-4986-af53-05c8cf2054bc.PNG)
 
-![Uploading soundcloud_dbdiagram.png…]()
 
 ## Feature List
 Songs - The user will be able to add, delete and edit songs to Sonic cloud. 
