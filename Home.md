@@ -12,4 +12,4 @@ Welcome to the API-Project--Soundcloud wiki!
 ## Feature List
 
 
-##Redux Store Shape
+## Redux Store Shape
