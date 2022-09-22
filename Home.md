@@ -15,7 +15,7 @@ Songs - The user will be able to add, delete and edit songs to Sonic cloud.
 Comments - The user will be able to add, remove, or delete their own comments on any song.
 
 ## Redux Store Shape
-
+SONGS
 store = {
   session: {},
   songs: {
@@ -30,3 +30,8 @@ store = {
       Artist: {
         artistData,
       },
+ comments: {
+  singleComment: {
+    commentData
+    }
+}
