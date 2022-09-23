@@ -31,7 +31,6 @@ store = {
         artistData,
       },
  comments: {
-  singleComment: {
-    commentData
+      commentData
     }
 }
